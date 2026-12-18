@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the akonadiclient package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: akonadiclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2025-02-20 20:23+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -56,13 +57,13 @@ msgstr "[opcijas]"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Assume that a collection is specified"
-msgstr "Pieņemt, ka ir precizēta kolekcija"
+msgstr "Pieņemt, ka ir norādīta kolekcija"
 
 #: src/abstractcommand.cpp:118
 #, kde-format
 msgctxt "@info:shell"
 msgid "Assume that an item is specified"
-msgstr "Pieņemt ir ir precizēts vienums"
+msgstr "Pieņemt, ka ir norādīts vienums"
 
 #: src/abstractcommand.cpp:126
 #, kde-format
@@ -128,7 +129,7 @@ msgstr "Pievienot vienumus kolekcijai"
 #: src/addcommand.cpp:59
 #, kde-format
 msgid "Base directory for input files/directories, default is current"
-msgstr "Datņu/mapju ievades pamata mape, noklusējums ir pašreizējais"
+msgstr "Ievades datņu/mapju pamata mape; noklusējums ir pašreizējā mape"
 
 #: src/addcommand.cpp:60
 #, kde-format
@@ -138,7 +139,7 @@ msgstr "mape"
 #: src/addcommand.cpp:63
 #, kde-format
 msgid "Flat mode, do not duplicate subdirectory structure"
-msgstr "Plakanais režīms — nedublēt apakšmaju struktūru"
+msgstr "Plakanais režīms — nedublēt apakšmapju struktūru"
 
 #: src/addcommand.cpp:66
 #, kde-format
@@ -221,12 +222,12 @@ msgstr "Mape „%1“ vairs nepastāv"
 #: src/addcommand.cpp:229
 #, kde-format
 msgid "Fetching collection \"%3\" in parent %1 \"%2\""
-msgstr "Izgūst kolekciju „%3“ vecākā %1 „%2“"
+msgstr "Izgūst kolekciju „%3“ vecākkolekcijā %1 „%2“"
 
 #: src/addcommand.cpp:241
 #, kde-format
 msgid "Need to create collection for '%1'"
-msgstr "„%1“ ir nepieciešamas izveidot jaunu kolekciju"
+msgstr "Nepieciešams izveidot kolekciju „%1“"
 
 #: src/addcommand.cpp:253
 #, kde-format
@@ -255,7 +256,7 @@ msgstr "Nevar noteikt datnes „%1“ MIME tipu"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Cannot determine parent collection for file ‘%1’"
-msgstr "Nevar noteikt datnes „%1“ vecāka kolekciju"
+msgstr "Nevar noteikt datnes „%1“ vecākkolekciju"
 
 #: src/addcommand.cpp:293
 #, kde-format
@@ -286,7 +287,7 @@ msgstr "„maildir“ mapes nosaukums ir mainīts uz „%1“"
 #: src/addcommand.cpp:396
 #, kde-format
 msgid "Creating collection \"%3\" under parent %1 \"%2\""
-msgstr "Izveido kolekciju „%3“ zem vecāka %1 „%2“"
+msgstr "Izveido kolekciju „%3“ vecākkolekcijā %1 „%2“"
 
 #: src/addcommand.cpp:414
 #, kde-format
@@ -302,7 +303,7 @@ msgstr "Datne „%2“ ir pievienota kā vienums „%1“"
 #: src/agentscommand.cpp:37
 msgctxt "info:shell"
 msgid "Manage Akonadi agents"
-msgstr "Pārvaldiet „Akonadi“ aģentus"
+msgstr "Pārvaldīt „Akonadi“ aģentus"
 
 #: src/agentscommand.cpp:51
 #, kde-format
@@ -312,7 +313,7 @@ msgstr "Uzskaitīt visus aģentus"
 #: src/agentscommand.cpp:54
 #, kde-format
 msgid "Set state \"online\" or \"offline\" for specified agents"
-msgstr "Noteiktiem aģentiem iestatiet statusu „tiešsaistē“ vai „nesaistē“"
+msgstr "Iestatīt norādītajiem aģentiem statusu „tiešsaistē“ vai „bezsaistē“"
 
 #: src/agentscommand.cpp:55
 #, kde-format
@@ -323,7 +324,7 @@ msgstr "statuss"
 #: src/agentscommand.cpp:58
 #, kde-format
 msgid "Get state for the specified agent"
-msgstr "Iegūstiet noteikta aģenta statusu"
+msgstr "Iegūt norādītā aģenta statusu"
 
 #: src/agentscommand.cpp:61
 #, kde-format
@@ -351,7 +352,7 @@ msgstr "[aģenti...]"
 #, kde-format
 msgctxt "@info:shell"
 msgid "No agents or options specified"
-msgstr "Nav precizēti aģenti vai opcijas"
+msgstr "Nav norādīti aģenti vai opcijas"
 
 #: src/agentscommand.cpp:98
 #, kde-format
@@ -363,7 +364,7 @@ msgstr "Nederīgs stāvoklis „%1“"
 #, kde-format
 msgctxt "@info:shell"
 msgid "No option specified"
-msgstr "Nav precizēta opcija"
+msgstr "Nav norādīta opcija"
 
 #: src/agentscommand.cpp:143
 #, kde-format
@@ -414,17 +415,17 @@ msgstr "Pievienot atribūtu"
 #: src/attributescommand.cpp:99
 #, kde-format
 msgid "Modify an existing attribute"
-msgstr "Modificēt pastāvošu atribūtu"
+msgstr "Modificēt esošu atribūtu"
 
 #: src/attributescommand.cpp:102
 #, kde-format
 msgid "Delete an existing attribute"
-msgstr "Dzēst pastāvošu atribūtu"
+msgstr "Dzēst esošu atribūtu"
 
 #: src/attributescommand.cpp:105
 #, kde-format
 msgid "Show or interpret the attribute value as hex encoded"
-msgstr "Rādīt vai interpretēt atribūt vērtību kā heksadecimāli kodētu"
+msgstr "Rādīt vai interpretēt atribūta vērtību kā heksadecimāli kodētu"
 
 #: src/attributescommand.cpp:108
 #, kde-format
@@ -445,7 +446,7 @@ msgstr "Atjaunot mainītos mapes atribūtus"
 #, kde-format
 msgctxt "@info:shell"
 msgid "The collection: an ID, path or Akonadi URL"
-msgstr "Kolekcija: ID, ceļā vai „Akonadi“ URL"
+msgstr "Kolekcija: ID, ceļš vai „Akonadi“ URL"
 
 #: src/attributescommand.cpp:126 src/groupcommand.cpp:78
 #, kde-format
@@ -481,31 +482,31 @@ msgstr "Iespējams norādīt tikai vienu darbības režīmu"
 #, kde-format
 msgctxt "@info:shell"
 msgid "No collection specified"
-msgstr "Kolekcija nav precizēta"
+msgstr "Kolekcija nav norādīta"
 
 #: src/attributescommand.cpp:220
 #, kde-format
 msgctxt "@info:shell"
 msgid "No attribute name/value specified to add"
-msgstr "Pievienošanai nav precizēts neviens atribūta nosaukums/vērtība"
+msgstr "Pievienošanai nav norādīts neviens atribūta nosaukums/vērtība"
 
 #: src/attributescommand.cpp:228
 #, kde-format
 msgctxt "@info:shell"
 msgid "No attribute name specified to delete"
-msgstr "Dzēšanai nav precizēts neviens atribūt nosaukums"
+msgstr "Dzēšanai nav norādīts neviens atribūta nosaukums"
 
 #: src/attributescommand.cpp:234
 #, kde-format
 msgctxt "@info:shell"
 msgid "No attribute name/value specified to modify"
-msgstr "Modificēšanai nav precizēts neviens atribūta nosaukums/vērtība"
+msgstr "Modificēšanai nav norādīts neviens atribūta nosaukums/vērtība"
 
 #: src/attributescommand.cpp:243
 #, kde-format
 msgctxt "@info:shell"
 msgid "Too many arguments specified, from '%1'"
-msgstr "Precizēti pārāk daudzi parametri, no „%1“"
+msgstr "Norādīti pārāk daudzi parametri, sākot no „%1“"
 
 #: src/attributescommand.cpp:269
 #, kde-format
@@ -558,7 +559,7 @@ msgstr "Atrastas %1 pašreizējas „Akonadi“ kolekcijas"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Cannot save backup list to '%1'"
-msgstr "Nevar saglabāt rezerves kopiju sarakstu uz „%1“"
+msgstr "Nevar saglabāt dublējuma sarakstu uz „%1“"
 
 #: src/attributescommand.cpp:424
 #, kde-format
@@ -570,7 +571,7 @@ msgstr "Saglabā kolekcijas atribūtus uz „%1“"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Saved attributes for %1 collections"
-msgstr "Saglabātie atribūti %1 kolekcijām"
+msgstr "Saglabāti %1 kolekciju atribūti"
 
 #: src/attributescommand.cpp:462
 #, kde-format
@@ -582,13 +583,13 @@ msgstr "Nolasa saglabātos atribūtus no „%1“"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Read attributes for %1 collections"
-msgstr "Lasīt atribūtus %1 kolekcijām"
+msgstr "Nolasīti %1 kolekciju atribūti"
 
 #: src/attributescommand.cpp:507
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Checking current collection attributes"
-msgstr "Pārbaude pašreizējās kolekcijas atribūtus"
+msgstr "Pārbauda pašreizējās kolekcijas atribūtus"
 
 #: src/attributescommand.cpp:531
 #, kde-kuit-format
@@ -600,7 +601,7 @@ msgstr "Mapei „%1“ bija atribūti, bet to vairs nav"
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot fetch collection %1 \"%2\""
-msgstr "Nevar izgūt kolekciju „%1“ „%2“"
+msgstr "Nevar izgūt kolekciju %1 „%2“"
 
 #: src/attributescommand.cpp:562
 #, kde-kuit-format
@@ -730,7 +731,7 @@ msgstr "Nezināma komanda „%1“"
 #, kde-format
 msgctxt "@info:shell"
 msgid "No command specified (try '%1 --help')"
-msgstr "Nav precizēta komanda (mēģiniet „%1 --help“)"
+msgstr "Nav norādīta komanda (mēģiniet „%1 --help“)"
 
 #: src/commandfactory.cpp:153
 #, kde-format
@@ -762,7 +763,7 @@ msgstr "avots..."
 #, kde-format
 msgctxt "@info:shell"
 msgid "Existing collections or items to copy"
-msgstr "Pastāvošās kolekcijas vai vienumi, ko kopēt."
+msgstr "Esošās kolekcijas vai vienumi, ko kopēt"
 
 #: src/copycommand.cpp:60
 #, kde-format
@@ -774,7 +775,7 @@ msgstr "Galamērķa kolekcija, kurā iekopēt"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Missing source/destination arguments"
-msgstr "Trūkst avota/galamērķa argumenti"
+msgstr "Trūkst avota/galamērķa parametru"
 
 #: src/copycommand.cpp:77
 #, kde-format
@@ -857,7 +858,7 @@ msgstr "Vairāk nav apstrādājamu apakškolekciju"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Cannot copy/move sub-collection '%2' from '%1', %3"
-msgstr "Nevar kopēt/pārvietot apakškolekciju „%2“ no „%1“. %3"
+msgstr "Nevar kopēt/pārvietot apakškolekciju „%2“ no „%1“, %3"
 
 #: src/copycommand.cpp:270
 #, kde-format
@@ -868,7 +869,7 @@ msgstr "Nevar izgūt „%1“ vienumus, %2"
 #: src/copycommand.cpp:278
 #, kde-format
 msgid "No items to process"
-msgstr "Nav apstrādājama vienuma"
+msgstr "Nav apstrādājamu vienumu"
 
 #: src/copycommand.cpp:285
 #, kde-format
@@ -897,12 +898,12 @@ msgstr "Nevar nokopēt/pārvietot vienumus no „%1“: %2"
 #: src/createcommand.cpp:35
 msgctxt "info:shell"
 msgid "Create a new collection"
-msgstr "Izveidot jaunu mapi"
+msgstr "Izveidot jaunu kolekciju"
 
 #: src/createcommand.cpp:53
 #, kde-format
 msgid "Parent collection to create in"
-msgstr "Vecāka kolekcija, kurā izveidot"
+msgstr "Vecākkolekcija, kurā izveidot"
 
 #: src/createcommand.cpp:54
 #, kde-format
@@ -939,7 +940,7 @@ msgstr "Nav norādīts kolekcijas nosaukums"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Cannot fetch parent collection '%1', %2"
-msgstr "Nevar izgūt vecāku kolekciju „%1“, %2"
+msgstr "Nevar izgūt vecākkolekciju „%1“, %2"
 
 #: src/createcommand.cpp:125
 #, kde-format
@@ -959,7 +960,7 @@ msgstr "Kļūda, iegūstot jaunās kolekcijas ceļu, %1"
 #: src/createcommand.cpp:161
 #, kde-format
 msgid "Created new collection '%1'"
-msgstr "Izveidoja jaunu kolekciju „%1“"
+msgstr "Izveidota jauna kolekcija „%1“"
 
 #: src/deletecommand.cpp:39
 msgctxt "info:shell"
@@ -976,7 +977,7 @@ msgstr "Kolekcija vai vienums"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Missing collection/item argument"
-msgstr "Trūkst kolekcijas/vienuma argumenta"
+msgstr "Trūkst kolekcijas/vienuma parametra"
 
 #: src/deletecommand.cpp:104
 #, kde-format
@@ -1009,42 +1010,42 @@ msgstr "Vienums ir izdzēsts"
 #: src/dumpcommand.cpp:46
 msgctxt "info:shell"
 msgid "Dump a collection to a directory structure"
-msgstr "Izmest kolekciju mapes struktūrā"
+msgstr "Izvadīt kolekciju mapju struktūrā"
 
 #: src/dumpcommand.cpp:58
 #, kde-format
 msgid "Dump email messages in maildir directory structure"
-msgstr "Izmest e-pasta vēstules „maildir“ mapju struktūrā"
+msgstr "Izvadīt e-pasta vēstules „maildir“ mapju struktūrā"
 
 #: src/dumpcommand.cpp:61
 #, kde-format
 msgid "Dump items with Akonadi category URLs, otherwise text names"
 msgstr ""
-"Izmest vienumus ar „Akonadi“ kategorijas URL, pretējā gadījumā teksta "
-"nosaukumus"
+"Izvadīt vienumus ar „Akonadi“ kategoriju URL, pretējā gadījumā ar teksta "
+"nosaukumiem"
 
 #: src/dumpcommand.cpp:64
 #, kde-format
 msgid "Operate even if destination directory is not empty"
-msgstr "Darboties arī tad, ja mērķa mape nav tukša"
+msgstr "Darboties arī tad, ja galamērķa mape nav tukša"
 
 #: src/dumpcommand.cpp:67
 #, kde-format
 msgctxt "@info:shell"
 msgid "The collection to dump: an ID, path or Akonadi URL"
-msgstr "Izmetamā kolekcija: ID, ceļš vai „Akonadi“ URL"
+msgstr "Izvadāmā kolekcija: ID, ceļš vai „Akonadi“ URL"
 
 #: src/dumpcommand.cpp:68
 #, kde-format
 msgctxt "@info:shell"
 msgid "The destination directory to dump to"
-msgstr "Mērķa mape, uz kuru izmest"
+msgstr "Galamērķa mape, kurā izvadīt"
 
 #: src/dumpcommand.cpp:76
 #, kde-format
 msgctxt "@info:shell"
 msgid "No destination directory specified"
-msgstr "Nav norādīta mērķa mape"
+msgstr "Nav norādīta galamērķa mape"
 
 #: src/dumpcommand.cpp:91
 #, kde-format
@@ -1062,7 +1063,7 @@ msgstr "Mape „%1“ nav tukša (izmantojiet „-f“, lai darbību piespiestu)
 #, kde-format
 msgctxt "@info:shell"
 msgid "Collection %1 cannot contain items"
-msgstr "Kolekcija „%1“ nesatur vienumus"
+msgstr "Kolekcija „%1“ nevar saturēt vienumus"
 
 #: src/dumpcommand.cpp:145
 #, kde-format
@@ -1074,7 +1075,7 @@ msgstr "Kolekcija „%1“ nesatur vienumus"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Item '%1' has no payload"
-msgstr "Vienumam „%1“ nav derīga satura"
+msgstr "Vienumam „%1“ nav satura"
 
 #: src/dumpcommand.cpp:242
 #, kde-format
@@ -1091,8 +1092,7 @@ msgstr "Nevar saglabāt datni „%1“"
 #: src/editcommand.cpp:37
 msgctxt "info:shell"
 msgid "Edit the raw payload for the specified item using $EDITOR"
-msgstr ""
-"Rediģēt neapstrādātu derīgo saturu noteiktam vienumam, izmantojot $EDITOR"
+msgstr "Rediģēt norādītā vienuma neapstrādāto saturu, izmantojot $EDITOR"
 
 #: src/editcommand.cpp:54
 #, kde-format
@@ -1104,7 +1104,7 @@ msgstr "Rediģējamais vienums"
 #, kde-format
 msgctxt "@info:shell"
 msgid "No item specified"
-msgstr "Neviens vienums nav prezicēts"
+msgstr "Nav norādīts neviens vienums"
 
 #: src/editcommand.cpp:95
 #, kde-format
@@ -1140,7 +1140,7 @@ msgstr "kļūda"
 #, kde-format
 msgctxt "@info:shell"
 msgid "warning"
-msgstr "uzmanību"
+msgstr "brīdinājums"
 
 #: src/errorreporter.cpp:51
 #, kde-format
@@ -1191,7 +1191,7 @@ msgstr "Saglabāt, pārbaudīt vai atjaunot „Akonadi“ mapju ID"
 #: src/folderscommand.cpp:112
 #, kde-format
 msgid "Save current folder ID assignments"
-msgstr "Saglabāt pašreiz piešķirtos ID"
+msgstr "Saglabāt pašreizējos mapju ID piešķīrumus"
 
 #: src/folderscommand.cpp:115
 #, kde-format
@@ -1201,21 +1201,19 @@ msgstr "Pārbaudīt pašreizējos pret saglabātajiem ID piešķīrumiem"
 #: src/folderscommand.cpp:118
 #, kde-format
 msgid "Restore configuration files with changed folder ID assignments"
-msgstr ""
-"Atjaunināt konfigurācijas datnes ar nomainītajiem mapju ID piešķīrumiem"
+msgstr "Atjaunot konfigurācijas datnes ar mainītajiem mapju ID piešķīrumiem"
 
 #: src/folderscommand.cpp:141
 #, kde-format
 msgctxt "@info:shell"
 msgid "Only one of the 'backup', 'check' or 'restore' options may be specified"
-msgstr ""
-"Iespējams precizēt tikai vienu no „backup“, „check“ vai „restore“ opciju"
+msgstr "Var norādīt tikai vienu no opcijām „backup“, „check“ vai „restore“"
 
 #: src/folderscommand.cpp:145
 #, kde-format
 msgctxt "@info:shell"
 msgid "One of the 'backup', 'check' or 'restore' options must be specified"
-msgstr "Jāprecizē viena no „backup“, „check“ vai „restore“ opcijām"
+msgstr "Jānorāda viena no opcijām „backup“, „check“ vai „restore“"
 
 #: src/folderscommand.cpp:180
 #, kde-format
@@ -1282,7 +1280,7 @@ msgstr "Atjaunināts „%1“ grupā „%2“ mapei „%3“ uz „%4“"
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1 settings values were changed"
-msgstr "Nomainīts %1 iestatījumu vērtības"
+msgstr "Nomainītas %1 iestatījumu vērtības"
 
 #: src/folderscommand.cpp:536
 #, kde-kuit-format
@@ -1307,9 +1305,9 @@ msgid ""
 ">execute the command:<nl/><bcode>  %1 %2 --restore</bcode><nl/>to implement "
 "the changes."
 msgstr ""
-"Izejiet no visām palaistajām PIM programmām un <nl/>apturiet „Akonadi“ "
-"serveri, pēc tam<nl/>izpildiet komandu:<nl/><bcode> %1 %2 --restore</"
-"bcode><nl/>, kas veiks izmaiņas."
+"Izejiet no visām palaistajām PIM programmām un<nl/>apturiet „Akonadi“ "
+"serveri, pēc tam<nl/>izpildiet komandu:<nl/><bcode>  %1 %2 --restore</"
+"bcode><nl/>lai veiktu izmaiņas."
 
 #: src/folderscommand.cpp:558
 #, kde-format
@@ -1321,7 +1319,7 @@ msgstr "Saglabā mapju ceļus uz „%1“"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Saved %1 collection folder paths"
-msgstr "Ir saglabāti %1 kolekcijas mapju ceļi"
+msgstr "Ir saglabāti %1 kolekciju mapju ceļi"
 
 #: src/folderscommand.cpp:570
 #, kde-format
@@ -1333,7 +1331,7 @@ msgstr "Nolasa saglabātos mapju ceļus no „%1“"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Read %1 saved collection paths"
-msgstr "Nolasa %1 saglabātos kolekciju ceļus"
+msgstr "Nolasīti %1 saglabātie kolekciju ceļi"
 
 #: src/folderscommand.cpp:601
 #, kde-format
@@ -1351,7 +1349,7 @@ msgstr "Mapei „%1“ ir mainīts ID no %2 uz %3"
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Defined %1 change data patterns for %2 config file names"
-msgstr "Definēti %1 izmaiņu datu modeļi %2 konfigurācijas datņu nosaukumiem"
+msgstr "Definēti %1 izmaiņu datu šabloni %2 konfigurācijas datņu nosaukumiem"
 
 #: src/folderscommand.cpp:685
 #, kde-kuit-format
@@ -1363,7 +1361,7 @@ msgstr "Saglabātais mapju saraksts „%1“ nepastāv"
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Current folder list '%1' does not exist"
-msgstr "Pašreizējās mapju saraksts „%1“ nepastāv"
+msgstr "Pašreizējais mapju saraksts „%1“ nepastāv"
 
 #: src/folderscommand.cpp:693
 #, kde-format
@@ -1503,7 +1501,7 @@ msgstr "nosaukums"
 #: src/groupcommand.cpp:74
 #, kde-format
 msgid "Brief output (for 'expand', email addresses only)"
-msgstr "Īsa izvade (tikai „expand“ e-pasta adresēm)"
+msgstr "Īsa izvade („expand“ — tikai e-pasta adreses)"
 
 #: src/groupcommand.cpp:77
 #, kde-format
@@ -1523,7 +1521,7 @@ msgctxt "@info:shell"
 msgid ""
 "Only one of the 'expand', 'add', 'delete' or 'clean' options may be specified"
 msgstr ""
-"Iespējams precizēt tikai vienu no „expand“, „add“ „delete“ vai „clean“ opciju"
+"Var norādīt tikai vienu no opcijām „expand“, „add“, „delete“ vai „clean“"
 
 #: src/groupcommand.cpp:115
 #, kde-format
@@ -1535,13 +1533,13 @@ msgstr "Nav norādīti pievienojamie vienumi"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Only one item may be specified to add with 'comment'"
-msgstr "Ar pievienošanu ar komentāru var norādīt tikai vienu vienumu"
+msgstr "Pievienojot ar „comment“, var norādīt tikai vienu vienumu"
 
 #: src/groupcommand.cpp:133
 #, kde-format
 msgctxt "@info:shell"
 msgid "No items specified to delete"
-msgstr "Nav precizēti vienumi dzēšanai"
+msgstr "Nav norādīti dzēšamie vienumi"
 
 #: src/groupcommand.cpp:147
 #, kde-format
@@ -1682,7 +1680,7 @@ msgctxt ""
 "@info:shell section header 1=item 2=groupref count 3=ref count 4=data count "
 "5=name"
 msgid "Removing from group %1 \"%2\":"
-msgstr "Noņemt no grupas %1 „%2“:"
+msgstr "Noņem no grupas %1 „%2“:"
 
 #: src/groupcommand.cpp:638
 #, kde-format
@@ -1707,7 +1705,7 @@ msgstr "Importēt XML datni"
 #, kde-format
 msgctxt "@info:shell"
 msgid "The parent collection under which to import the file"
-msgstr "Vecākkolekcija, zem kuras datni importēt"
+msgstr "Vecākkolekcija, kurā importēt datni"
 
 #: src/importcommand.cpp:57
 #, kde-format
@@ -1743,7 +1741,7 @@ msgstr "Neizdodas izgūt vecākkolekciju, %1"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Unable to fetch children of parent collection, %1"
-msgstr "Neizdodas izgūt vecākkolekcijai pakļauto kolekciju, %1"
+msgstr "Neizdodas izgūt vecākkolekcijas apakškolekcijas, %1"
 
 #: src/importcommand.cpp:122
 #, kde-format
@@ -1767,7 +1765,7 @@ msgstr "Apstrādā kolekciju „%1“"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Invalid parent for collection with remote ID '%1'"
-msgstr "Nederīgs kolekcijas vecāks ar attālo ID „%1“"
+msgstr "Nederīga vecākkolekcija kolekcijai ar attālo ID „%1“"
 
 #: src/importcommand.cpp:176
 #, kde-format
@@ -1797,7 +1795,7 @@ msgstr "Kļūda, izveidojot vienumu, %1"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Created item '%1'"
-msgstr "Izveidoja vienumu „%1“"
+msgstr "Izveidots vienums „%1“"
 
 #: src/infocommand.cpp:38
 msgctxt "info:shell"
@@ -1975,7 +1973,7 @@ msgstr "Vienums"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Modified"
-msgstr "Modificēts"
+msgstr "Mainīts"
 
 #: src/infocommand.cpp:274
 #, kde-format
@@ -1987,7 +1985,7 @@ msgstr "Revīzija"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Payload"
-msgstr "Derīgais saturs"
+msgstr "Saturs"
 
 #: src/infocommand.cpp:276
 #, kde-format
@@ -2028,12 +2026,12 @@ msgstr "Nezināms"
 #: src/listcommand.cpp:35
 msgctxt "info:shell"
 msgid "List sub-collections and/or items in a specified collection"
-msgstr "Saraksts ar norādītās kolekcijas apakškolekcijām un/vai vienumiem"
+msgstr "Uzskaitīt norādītās kolekcijas apakškolekcijas un/vai vienumus"
 
 #: src/listcommand.cpp:47
 #, kde-format
 msgid "List more detailed information"
-msgstr "Saraksts ar sīkāku informāciju"
+msgstr "Uzskaitīt sīkāku informāciju"
 
 #: src/listcommand.cpp:50
 #, kde-format
@@ -2054,7 +2052,7 @@ msgstr "Uzskaitīt apakškolekcijas rekursīvi"
 #, kde-format
 msgctxt "@info:shell"
 msgid "The collection to list: an ID, path or Akonadi URL"
-msgstr "Uzskaitāmās kolekcijas: OD, ceļš vai „Akonadi“ URL"
+msgstr "Uzskaitāmā kolekcija: ID, ceļš vai „Akonadi“ URL"
 
 #: src/listcommand.cpp:75
 #, kde-format
@@ -2074,7 +2072,7 @@ msgctxt "@info:shell output section header 1=count, 2=collection"
 msgid "Collection %2 has %1 recursive sub-collection:"
 msgid_plural "Collection %2 has %1 recursive sub-collections:"
 msgstr[0] "Kolekcijai „%2“ ir %1 rekursīva apakškolekcija:"
-msgstr[1] "Kolekcijai „%2“ ir %1 rekursīvas apakškolekcija:"
+msgstr[1] "Kolekcijai „%2“ ir %1 rekursīvas apakškolekcijas:"
 msgstr[2] "Kolekcijai „%2“ ir %1 rekursīvu apakškolekciju:"
 
 #: src/listcommand.cpp:173
@@ -2090,7 +2088,7 @@ msgstr[2] "Kolekcijai „%2“ ir %1 apakškolekciju:"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Collection %1 has no items"
-msgstr "Kolekcijai „%1“ nav apakškolekciju"
+msgstr "Kolekcijai „%1“ nav vienumu"
 
 #: src/listcommand.cpp:282
 #, kde-format
@@ -2210,7 +2208,7 @@ msgstr "Pārvietojamās kolekcijas vai vienumi"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Destination collection to move into"
-msgstr "Galamērķa vieta, kur kolekciju pārvietot"
+msgstr "Galamērķa kolekcija, kurā pārvietot"
 
 #: src/renamecommand.cpp:33
 msgctxt "info:shell"
@@ -2244,7 +2242,7 @@ msgstr "Kolekcija ir pārdēvēta"
 #: src/showcommand.cpp:34
 msgctxt "info:shell"
 msgid "Show the raw payload of an item"
-msgstr "Rādīt neapstrādātu vienuma derīgo saturu"
+msgstr "Rādīt vienuma neapstrādāto saturu"
 
 #: src/showcommand.cpp:43
 #, kde-format
@@ -2262,8 +2260,7 @@ msgstr "vienums..."
 #, kde-format
 msgctxt "@info:shell"
 msgid "Use raw payload (disables quoted-printable decoding)"
-msgstr ""
-"Izmantot neapstrādātu derīgo saturu (izslēdz „quoted-printable“ atkodēšanu)"
+msgstr "Izmantot neapstrādātu saturu (izslēdz „quoted-printable“ atkodēšanu)"
 
 #: src/showcommand.cpp:51
 #, kde-format
@@ -2335,7 +2332,7 @@ msgstr "id"
 #: src/tagscommand.cpp:76
 #, kde-format
 msgid "Retain intermediate tags added when the 'id' option is used"
-msgstr "Atjaunot pievienotās starpbirkas, kad izmanto „id“ opciju"
+msgstr "Paturēt starpbirkas, kas pievienotas, izmantojot opciju „id“"
 
 #: src/tagscommand.cpp:77
 #, kde-format
@@ -2372,20 +2369,20 @@ msgid ""
 "Only one of the 'list', 'add', 'delete', or 'backup'/'restore' options may "
 "be specified"
 msgstr ""
-"Iespējams precizēt tikai vienu no „list“, „add“ „delete“ vai „backup/"
-"restore“ opciju"
+"Var norādīt tikai vienu no opcijām „list“, „add“, „delete“ vai „backup“/"
+"„restore“"
 
 #: src/tagscommand.cpp:131
 #, kde-format
 msgctxt "@info:shell"
 msgid "No tags specified to add"
-msgstr "Nav precizēta neviena pievienojama birka"
+msgstr "Nav norādīta neviena pievienojamā birka"
 
 #: src/tagscommand.cpp:136
 #, kde-format
 msgctxt "@info:shell"
 msgid "Multiple tags cannot be specified to add with 'id'"
-msgstr "Pievienošanai ir „id“ nevar norādīt vairākas birkas"
+msgstr "Pievienojot ar „id“, nevar norādīt vairākas birkas"
 
 #: src/tagscommand.cpp:145
 #, kde-format
@@ -2439,7 +2436,7 @@ msgstr "Neizdevās pievienot birku „%1“"
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Cannot create a tag with ID %1, sequence already at ID %2"
-msgstr "Neizdevās pievienot birku ar ID %1, sekvencei jau pastāv pie ID %2"
+msgstr "Nevar izveidot birku ar ID %1 — secība jau ir pie ID %2"
 
 #: src/tagscommand.cpp:341
 #, kde-kuit-format
@@ -2463,7 +2460,7 @@ msgstr "Dzēšamās birkas ID %1 nepastāv"
 #, kde-kuit-format
 msgctxt "@info:shell"
 msgid "Tag could not be created with the requested ID"
-msgstr "Nevar pievienot birku ar pieprasīto ID"
+msgstr "Nevar izveidot birku ar pieprasīto ID"
 
 #: src/tagscommand.cpp:464
 #, kde-format
@@ -2521,7 +2518,7 @@ msgstr "Neizdevās iestatīt termināli"
 #: src/updatecommand.cpp:35
 msgctxt "info:shell"
 msgid "Update an item's payload from a file"
-msgstr "Atjaunināt vienuma derīgo saturu no datnes"
+msgstr "Atjaunināt vienuma saturu no datnes"
 
 #: src/updatecommand.cpp:52
 #, kde-format
