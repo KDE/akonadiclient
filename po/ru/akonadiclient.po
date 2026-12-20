@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: akonadiclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-02-13 16:26+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-19 08:59+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -2034,7 +2034,7 @@ msgstr "нет"
 #, kde-format
 msgctxt "@info:shell"
 msgid "(none)"
-msgstr "(отсутсвует)"
+msgstr "(отсутствует)"
 
 #: src/infocommand.cpp:286
 #, kde-format
