@@ -229,7 +229,7 @@ void InfoCommand::onParentPathFetched(KJob *job)
 
         QStringList rightsList;
         Collection::Rights rights = mInfoCollection->rights();
-        if (rights & Collection::ReadOnly) {
+        if (mInfoCollection->isReadOnly()) {
             rightsList << i18nc("@info:shell", "ReadOnly");
         }
         if (rights & Collection::CanChangeItem) {
