@@ -3,3 +3,4 @@ KTdata
 /build*/
 .clang-format
 CMakeLists.txt.user
+compile_commands.json
