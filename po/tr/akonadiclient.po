@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: akonadiclient\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2026-12-07 17:33+0300\n"
+"PO-Revision-Date: 2026-12-29 20:22+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1020,7 +1020,7 @@ msgstr "Akonadi kategori URL’si olan ögeleri dök, yoksa metin adlarını dö
 #: src/dumpcommand.cpp:64
 #, kde-format
 msgid "Operate even if destination directory is not empty"
-msgstr "Hedef dizin boş olsa bile çalış"
+msgstr "Hedef dizin boş olmasa bile çalış"
 
 #: src/dumpcommand.cpp:67
 #, kde-format
@@ -1109,7 +1109,7 @@ msgstr "“%1” ögesi için sonuç bulunamadı"
 #, kde-format
 msgctxt "@info:shell"
 msgid "EDITOR environment variable needs to be set"
-msgstr "EDITOR çevre değişkeninin ayarlanması gerekiyor"
+msgstr "EDITOR ortam değişkeninin ayarlanması gerekiyor"
 
 #: src/editcommand.cpp:124
 #, kde-format
@@ -1490,7 +1490,7 @@ msgstr "Gruptan bilinmeyen öge başvurularını kaldır"
 #: src/groupcommand.cpp:70
 #, kde-format
 msgid "Email comment (name) for an added item"
-msgstr "Eklenen bir öge için yorum (ad) e-postala"
+msgstr "Eklenen bir ögenin e-posta yorumu (ad)"
 
 #: src/groupcommand.cpp:71
 #, kde-format
