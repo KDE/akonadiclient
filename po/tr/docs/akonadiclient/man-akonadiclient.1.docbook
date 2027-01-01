@@ -1,0 +1,921 @@
+<?xml version="1.0" ?>
+<!DOCTYPE refentry PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+<!ENTITY % Turkish "INCLUDE">
+]>
+
+<refentry lang="&language;">
+<refentryinfo>
+<title
+>akonadiclient kılavuz sayfası</title>
+<author
+><firstname
+>Bhaskar</firstname
+> <surname
+>Kandiyal</surname
+> <contrib
+>akonadiclient kılavuz sayfası.</contrib
+> <email
+>bkandiyal@gmail.com</email
+></author>
+<date
+>2018‒07‒26</date>
+<productname
+>AkonadiClient</productname>
+</refentryinfo>
+
+<refmeta>
+<refentrytitle
+><command
+>akonadiclient</command
+></refentrytitle>
+<manvolnum
+>1</manvolnum>
+</refmeta>
+
+<refnamediv>
+<refname
+><command
+>akonadiclient</command
+></refname>
+<refpurpose
+>Akonadi için bir komut satırı istemcisi</refpurpose>
+</refnamediv>
+
+<refsynopsisdiv>
+<cmdsynopsis
+><command
+>akonadiclient</command
+> <arg choice="opt"
+>komut</arg
+> <arg choice="opt"
+>--help</arg
+> <arg choice="opt"
+>--version</arg
+> <arg choice="opt"
+>&kde; Genel Seçenekleri</arg
+> <arg choice="opt"
+>Qt Genel Seçenekleri</arg
+> </cmdsynopsis>
+</refsynopsisdiv>
+
+<refsect1>
+<title
+>Açıklama</title>
+<para
+>akonadiclient, KDE’nin Akonadi veri deposunu işlemek için bir komut satırı istemcisidir. Akonadi verisini komut satırından işlemek için kolay bir yol sağlar. Örneğin, öge ve koleksiyon ekleme, koleksiyonları yeniden adlandırma veya taşıma ve ayrıca Akonadi aracılarını denetleme.</para>
+
+</refsect1>
+
+<refsect1>
+<title
+>Komutlar</title>
+	<refsect2>
+		<title
+>Dosya Sistemi Komutları</title>
+		<variablelist>
+
+		<varlistentry>
+		<term
+><option
+>copy</option
+></term>
+		<listitem>
+		<para
+>akonadiclient copy [SEÇENEKLER] KAYNAK HEDEF</para>
+		<para
+>Koleksiyonları veya ögeleri bir koleksiyondan diğerine kopyalamak için kullanılır.</para>
+		<para
+>Seçenekler:</para>
+		<variablelist>
+			<varlistentry>
+			<term
+><option
+>-n, --dryrun</option
+></term>
+			<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+			</varlistentry>
+		</variablelist>
+		</listitem>
+		</varlistentry>
+
+		<varlistentry>
+		<term
+><option
+>create</option
+></term>
+		<listitem>
+		<para
+>akonadiclient create [SEÇENEKLER] KOLEKSİYON</para>
+		<para
+>Yeni bir koleksiyon oluşturur. En üst düzey koleksiyonların yalnızca bir Akonadi kaynağı tarafından oluşturulabileceğini unutmayın.</para>
+		<para
+>Seçenekler:</para>
+		<variablelist>
+			<varlistentry>
+			<term
+><option
+>-p, --parent <replaceable
+>koleksiyon</replaceable
+></option
+></term>
+			<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+			</varlistentry>
+			<varlistentry>
+			<term
+><option
+>-n, --dryrun</option
+></term>
+			<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+			</varlistentry>
+		</variablelist>
+		</listitem>
+		</varlistentry>
+
+		<varlistentry>
+		<term
+><option
+>delete</option
+></term>
+		<listitem>
+		<para
+>akonadiclient delete [SEÇENEKLER] KOLEKSİYON | ÖGE</para>
+		<para
+>Bir koleksiyonu veya ögeyi siler.</para>
+		<para
+>Seçenekler:</para>
+		<variablelist>
+			<varlistentry>
+			<term
+><option
+>-c, --collection</option
+></term>
+			<listitem
+><para
+>Argüman olarak bir koleksiyonun belirtildiğini varsay</para
+></listitem>
+			</varlistentry>
+
+			<varlistentry>
+			<term
+><option
+>-i, --item</option
+></term>
+			<listitem
+><para
+>Argüman olarak bir ögenin belirtildiğini varsay</para
+></listitem>
+			</varlistentry>
+
+			<varlistentry>
+			<term
+><option
+>-n, --dryrun</option
+></term>
+			<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+			</varlistentry>
+		</variablelist>
+		</listitem>
+		</varlistentry>
+
+		<varlistentry>
+		<term
+><option
+>list</option
+></term>
+		<listitem>
+		<para
+>akonadiclient list [SEÇENEKLER] KOLEKSİYON</para>
+		<para
+>Bir koleksiyonu veya ögeyi siler.</para>
+		<para
+>Seçenekler:</para>
+		<variablelist>
+
+			<varlistentry>
+			<term
+><option
+>-l, --details</option
+></term>
+			<listitem
+><para
+>Daha ayrıntılı bilgi göster</para
+></listitem>
+			</varlistentry>
+
+			<varlistentry>
+			<term
+><option
+>-c, --collections</option
+></term>
+			<listitem
+><para
+>Yalnızca alt koleksiyonları listele</para
+></listitem>
+			</varlistentry>
+
+			<varlistentry>
+			<term
+><option
+>-i, --items</option
+></term>
+			<listitem
+><para
+>Yalnızca kapsanılan ögeleri listele</para
+></listitem>
+			</varlistentry>
+
+		</variablelist>
+		</listitem>
+		</varlistentry>
+
+		<varlistentry>
+		<term
+><option
+>move</option
+></term>
+		<listitem>
+		<para
+>akonadiclient move [SEÇENEKLER] KAYNAK HEDEF</para>
+		<para
+>Koleksiyonları veya ögeleri başka bir koleksiyona taşı.</para>
+		<para
+>Seçenekler:</para>
+		<variablelist>
+
+			<varlistentry>
+			<term
+><option
+>-n, --dryrun</option
+></term>
+			<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+			</varlistentry>
+
+		</variablelist>
+		</listitem>
+		</varlistentry>
+
+		<varlistentry>
+		<term
+><option
+>rename</option
+></term>
+		<listitem>
+		<para
+>akonadiclient rename [SEÇENEKLER] KOLEKSİYON AD</para>
+		<para
+>Belirtilen koleksiyonu AD olarak yeniden adlandırır</para>
+		<para
+>Seçenekler:</para>
+		<variablelist>
+
+			<varlistentry>
+			<term
+><option
+>-n, --dryrun</option
+></term>
+			<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+			</varlistentry>
+
+		</variablelist>
+		</listitem>
+		</varlistentry>
+
+		</variablelist>
+	</refsect2>
+
+	<refsect2>
+		<title
+>Veri Komutları</title>
+		<variablelist>
+
+			<varlistentry>
+				<term
+><option
+>add</option
+></term>
+				<listitem>
+				<para
+>akonadiclient add [SEÇENEKLER] KOLEKSİYON DOSYALAR</para>
+				<para
+>Belirtilen bir koleksiyona öge ekle</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-b, --base <replaceable
+>dir</replaceable
+></option
+></term>
+					<listitem
+><para
+>Girdi dosyaları/dizinleri için temel dizin; varsayılan, geçerli dizindir</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-f, --flat</option
+></term>
+					<listitem
+><para
+>Düz kip, alt dizin yapısını yineleme</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-n, --dryrun</option
+></term>
+					<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-m, --mime <replaceable
+>mime-türü</replaceable
+></option
+></term>
+					<listitem
+><para
+>Kullanılacak MIME türü (kendiliğinden algılama yerine)</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+                        <varlistentry>
+				<term
+><option
+>dump</option
+></term>
+				<listitem>
+				<para
+>akonadiclient dump [SEÇENEKLER] KOLEKSİYON DİZİN</para>
+				<para
+>Bir KOLEKSİYONU bir DİZİN yapısına dök</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-m, --maildir</option
+></term>
+					<listitem
+><para
+>maildir dizin yapısında e-posta iletilerini dök</para
+></listitem>
+					</varlistentry>
+
+                                        <varlistentry>
+					<term
+><option
+>-a, --akonadi-categories</option
+></term>
+					<listitem
+><para
+>Ögeleri Akonadi kategorileriyle dök, aksi takdirde metin olarak</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-f, --force</option
+></term>
+					<listitem
+><para
+>Hedef dizin boş olmasa bile çalış</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-n, --dryrun</option
+></term>
+					<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>edit</option
+></term>
+				<listitem>
+				<para
+>akonadiclient edit [SEÇENEKLER] ÖGE</para>
+				<para
+>ÖGE yükünü, $EDITOR ortam değişkeniyle belirtilen metin düzenleyicisinde açar</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-n, --dryrun</option
+></term>
+					<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>expand</option
+></term>
+				<listitem>
+				<para
+>akonadiclient expand [SEÇENEKLER] ÖGE</para>
+				<para
+>Bir kişi grubu ögesini genişletir</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-b, --brief</option
+></term>
+					<listitem
+><para
+>Kısa çıktı (yalnızca e-posta adresleri)</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>export</option
+></term>
+				<listitem>
+				<para
+>akonadiclient export [SEÇENEKLER] KOLEKSİYON DOSYA</para>
+				<para
+>KOLEKSİYON ile belirtilen koleksiyonu, DOSYA ile belirtilen bir XML dosyasına dışa aktar.</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-n, --dryrun</option
+></term>
+					<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+                        <varlistentry>
+				<term
+><option
+>group</option
+></term>
+				<listitem>
+				<para
+>akonadiclient group [SEÇENEKLER] GRUP ARGÜMANLAR</para>
+				<para
+>Bir kişi GRUBUNU genişlet veya değiştir</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-e, --expand</option
+></term>
+					<listitem
+><para
+>Genişletilmiş kişi grubunu göster (varsayılan işlem)</para
+></listitem>
+					</varlistentry>
+
+                                        <varlistentry>
+					<term
+><option
+>-a, --add</option
+></term>
+					<listitem
+><para
+>Gruba kişi ekle</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-d, --delete</option
+></term>
+					<listitem
+><para
+>Gruptan bir kişi sil</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-C, --clean</option
+></term>
+					<listitem
+><para
+>Gruptan bilinmeyen öge başvurularını kaldır</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+                                            <term
+><option
+>-c, --comment <replaceable
+>ad</replaceable
+></option
+></term>
+					<listitem
+><para
+>Eklenen bir ögenin e-posta yorumu (ad)</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-b, --brief</option
+></term>
+					<listitem
+><para
+>Yalın çıktı (“expand” için yalnızca e-posta adresleri)</para
+></listitem>
+					</varlistentry>
+
+                                        <varlistentry>
+					<term
+><option
+>-n, --dryrun</option
+></term>
+					<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+
+			<varlistentry>
+				<term
+><option
+>import</option
+></term>
+				<listitem>
+				<para
+>akonadiclient import [SEÇENEKLER] ÜST DOSYA</para>
+				<para
+>Bir XML dosyasını, ÜST ile belirtilen koleksiyonun içine aktarır. Koleksiyon hâlihazırda varsa içeriği XML dosyasındaki koleksiyonun içeriğiyle birleştirilir.</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-n, --dryrun</option
+></term>
+					<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>info</option
+></term>
+				<listitem>
+				<para
+>akonadiclient info [SEÇENEKLER] KOLEKSİYON | ÖGE</para>
+				<para
+>Bir koleksiyon veya öge hakkındaki tüm bilgileri göster</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-c, --collection</option
+></term>
+					<listitem
+><para
+>Bir koleksiyonun belirtildiğini varsay</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-i, --item</option
+></term>
+					<listitem
+><para
+>Bir ögenin belirtildiğini varsay</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>show</option
+></term>
+				<listitem>
+				<para
+>akonadiclient show ÖGE</para>
+				<para
+>Bir ögenin ham yükünü gösterir</para>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>tags</option
+></term>
+				<listitem>
+				<para
+>akonadiclient tags [SEÇENEKLER]</para>
+				<para
+>Bilinen tüm künyeleri listele</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-b, --brief</option
+></term>
+					<listitem
+><para
+>Kısa çıktı — yalnızca künye adları</para
+></listitem>
+					</varlistentry>
+
+					<varlistentry>
+					<term
+><option
+>-u, --urls</option
+></term>
+					<listitem
+><para
+>Kısa çıktı — yalnızca künye URL’leri</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>update</option
+></term>
+				<listitem>
+				<para
+>akonadiclient update [SEÇENEKLER] ÖGE DOSYA</para>
+				<para
+>ÖGE ham yükünü DOSYA içeriğiyle günceller</para>
+				<para
+>Seçenekler:</para>
+				<variablelist>
+
+					<varlistentry>
+					<term
+><option
+>-n, --dryrun</option
+></term>
+					<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+					</varlistentry>
+
+				</variablelist>
+				</listitem>
+			</varlistentry>
+
+		</variablelist>
+	</refsect2>
+
+	<refsect2>
+		<title
+>Çeşitli Komutlar</title>
+		<variablelist>
+
+			<varlistentry>
+				<term
+><option
+>agents</option
+></term>
+				<listitem>
+					<para
+>akonadiclient agents [SEÇENEKLER] [ARACILAR…]</para>
+					<para
+>Akonadi aracılarının durumunu değiştirme, bir aracıyı yeniden başlatma veya tüm aracıları ve durumlarını listeleme gibi yönetim işlerini sağlar.</para>
+					<para
+>Seçenekler:</para>
+					<variablelist>
+
+						<varlistentry>
+							<term
+><option
+>-l, --list</option
+></term>
+							<listitem
+><para
+>Tüm aracıları listele</para
+></listitem>
+						</varlistentry>
+
+						<varlistentry>
+							<term
+><option
+>-s, --setstate <replaceable
+>durum</replaceable
+></option
+></term>
+							<listitem
+><para
+>Belirtilen aracıların durumunu ayarla. Geçerli durumlar “offline” ve “online” değerleridir.</para
+></listitem>
+						</varlistentry>
+
+						<varlistentry>
+							<term
+><option
+>-g, --getstate</option
+></term>
+							<listitem
+><para
+>Belirtilen aracıların durumunu al</para
+></listitem>
+						</varlistentry>
+
+						<varlistentry>
+							<term
+><option
+>-i, --info</option
+></term>
+							<listitem
+><para
+>Belirtilen aracılar hakkında bilgi göster</para
+></listitem>
+						</varlistentry>
+
+						<varlistentry>
+							<term
+><option
+>-r, --restart</option
+></term>
+							<listitem
+><para
+>Belirtilen aracıları yeniden başlatır</para
+></listitem>
+						</varlistentry>
+
+						<varlistentry>
+							<term
+><option
+>-n, --dryrun</option
+></term>
+							<listitem
+><para
+>Bir değişiklik yapmadan çalıştır</para
+></listitem>
+						</varlistentry>
+
+					</variablelist>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>help</option
+></term>
+				<listitem>
+					<para
+>akonadiclient help [KOMUT]</para>
+					<para
+>KOMUT için yardım görüntüler. KOMUT belirtilmezse tüm kullanılabilir komutları listeler</para>
+				</listitem>
+			</varlistentry>
+
+			<varlistentry>
+				<term
+><option
+>shell</option
+></term>
+				<listitem>
+					<para
+>akonadiclient shell</para>
+					<para
+>Komutları etkileşimli bir kabukta gir</para>
+				</listitem>
+			</varlistentry>
+		</variablelist>
+	</refsect2>
+</refsect1>
+
+<refsect1>
+<title
+>Örnekler</title>
+<para
+><emphasis role="bold"
+>akonadiclient list /</emphasis
+> — Kök koleksiyon altındaki tüm koleksiyonları listeler</para>
+<para
+><emphasis role="bold"
+>akonadiclient export /Notes notes.xml</emphasis
+> — /Notes koleksiyonundaki tüm ögeleri ve alt koleksiyonları “notes.xml” dosyasına dışa aktarır</para>
+<para
+><emphasis role="bold"
+>akonadiclient agents -l</emphasis
+> — Tüm aracıları listeler</para>
+<para
+><emphasis role="bold"
+>akonadiclient add /Notes note.txt</emphasis
+> — note.txt dosyasının içeriğini /Notes koleksiyonuna bir öge olarak ekler</para>
+<para
+><emphasis role="bold"
+>akonadiclient add -m application/x-vnd.akonadi.calendar.todo /Todos todo.ics</emphasis
+> — todo.ics dosyasının içeriğini /Todos koleksiyonuna bir YAPILACAK takvim girdisi olarak ekler.</para>
+</refsect1>
+
+</refentry>
